@@ -1,0 +1,8 @@
+<input
+  (keyup.enter)="setName(userInput.value)"
+  type="text"
+  #userInput
+  placeholder="enter the name"
+/>
+<button (click)="setName(userInput.value)">enter</button>
+<p>{{ name() }}</p>

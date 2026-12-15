@@ -1,0 +1,12 @@
+<p>counter : {{ count() }}</p>
+<button (click)="plus(+1)">+</button>
+<button (click)="increase()">+increase</button>
+<button (mousewheel)="increase2()">+increase2</button>
+<button (click)="plus(-1)">-</button>
+<button (click)="decrease(-1)">-</button>
+<button (click)="rest()">rest</button>
+<p>Plain variable: {{ plainCount }}</p>
+<p>Signal: {{ signalCount() }}</p>
+<button (click)="plainNow()">Plain: add now</button>
+<button (click)="plainAfterOneSecond()">Plain: add after 1 second</button>
+<button (click)="signalAfterOneSecond()">Signal: add after 1 second</button>
